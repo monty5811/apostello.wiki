@@ -1,0 +1,20 @@
+Welcome to the apostello wiki!
+
+*sms communication for churches*
+
+## Information
+
+ * [church.io/apostello](church.io/apostello)
+ * [Documentation](apostello.readthedocs.io)
+
+## Support
+
+ * Open an [issue](https://github.com/monty5811/apostello/issues)
+ * Get in touch on Slack: [![Chat with us](https://img.shields.io/badge/chat-slack-e01563.svg)](http://chat.church.io/)
+ * Or on Gitter: [![Gitter](https://badges.gitter.im/monty5811/apostello.svg)](https://gitter.im/monty5811/apostello?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+
+## Churches
+
+Some churches that have used apostello (please add to this list if you are using apostello)
+
+ * [St Columba's Free Church](stcsfc.org) (since Feb 2015)
