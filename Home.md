@@ -15,6 +15,6 @@ Welcome to the apostello wiki!
 
 ## Churches
 
-Some churches that have used apostello (please add to this list if you are using apostello)
+Some churches that have used apostello (please feel free to add to this list if you are using apostello)
 
- * [St Columba's Free Church](stcsfc.org) (since Feb 2015)
+ * [St Columba's Free Church](stcsfc.org) (since Jan 2015)
