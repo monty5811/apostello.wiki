@@ -18,3 +18,4 @@ Welcome to the apostello wiki!
 Some churches that have used apostello (please feel free to add to this list if you are using apostello)
 
  * [St Columba's Free Church](stcsfc.org) (since Jan 2015)
+ * [New Testament Christian Church of St. Louis] (ntccstl.org) (since May 2016)
