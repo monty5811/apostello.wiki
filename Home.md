@@ -5,7 +5,7 @@ Welcome to the apostello wiki!
 ## Information
 
  * [church.io/apostello](church.io/apostello)
- * [Documentation](apostello.readthedocs.io)
+ * [Documentation](http://apostello.readthedocs.io)
 
 ## Support
 
